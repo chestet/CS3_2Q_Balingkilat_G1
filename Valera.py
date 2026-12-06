@@ -2,7 +2,7 @@ class Playlist:
     def __init__(self):
         self.songs = []
 
-    def add(self, song):
+    def add(self, song): 
         self.songs.append(song)
 
     def getByTitle(self, title):
